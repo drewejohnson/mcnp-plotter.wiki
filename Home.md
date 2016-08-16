@@ -1,4 +1,4 @@
-v# Welcome to the mcnp-plotter wiki!
+# Welcome to the mcnp-plotter wiki!
 
 This project was developed out of necessity for some of my master's research and will hopefully continue to evolve and grow.
 
