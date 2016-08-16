@@ -12,3 +12,7 @@ Coordinate doublet is optional, as method defaults to xy plotting
 
 ### ASSUMPTIONS
 1. Only one tally style per output
+
+# Future Features
+1. Plot several keff cycle results on the same graph
+1. Plot fmesh tally results in three dimensions
