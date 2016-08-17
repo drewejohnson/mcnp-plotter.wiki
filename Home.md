@@ -4,9 +4,8 @@ This project was developed out of necessity for some of my master's research and
 
 ## Wiki Contents
 
-1. [Installing and Running the Code](https://github.com/drewejohnson/mcnp-plotter/wiki/Installation)
+1. [Running the Code](https://github.com/drewejohnson/mcnp-plotter/wiki/Installation)
 1. [Supported Features](https://github.com/drewejohnson/mcnp-plotter/wiki/Features)
-1. [Helpful Advice](https://github.com/drewejohnson/mcnp-plotter/wiki/Advice)
 1. [Development Status](https://github.com/drewejohnson/mcnp-plotter/wiki/Development)
 
 Andrew Johnson
